@@ -1769,16 +1769,6 @@ const GalleryModal = ({ images, initialImage, onClose, getImageUrl }) => {
                   </span>
                 </div>
               </div>
-              <div className="w-fit md:ml-auto mt-6 md:mt-0 flex justify-center md:justify-end"> 
-                <div className="border-2 border-dashed border-gray-400 rounded-lg p-2"  
-                    style={{ borderColor: theme.primaryColor }}> 
-                  <img
-                    src="/images/QR.png" 
-                    alt="QR kód pro objednání"
-                    className="w-32 h-32 object-contain" 
-                  />
-                </div>
-              </div>
             </div>
             <div className="mt-8">
               <h4
@@ -2047,14 +2037,6 @@ const Navigation = () => (
                       ...getFlowerPattern()                   // Pokud funkce getFlowerPattern existuje a je dostupná, použije i vzorek
                     }}
                   >
-                    <div className="border border-gray-600 rounded p-2"
-                         style={{ borderColor: theme.primaryColor }}>
-                      <img
-                        src="/images/QR.png" // Uprav cestu podle skutečného umístění a názvu souboru
-                        alt="QR kód pro kontakt"
-                        className="w-32 h-32 object-contain" // Uprav velikost podle potřeby
-                      />
-                    </div>
                   </div>
                 </div>
               </div>
