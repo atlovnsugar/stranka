@@ -1,18 +1,18 @@
 [
   {
     "service": "První vyšetření (60 minut)",
-    "price": "1 400 Kč"
+    "price": "1 800 Kč"
   },
   {
     "service": "Logopedická terapie (30 minut)",
-    "price": "700 Kč"
+    "price": "800 Kč"
   },
   {
     "service": "Online konzultace (30 minut)",
-    "price": "700 Kč"
+    "price": "800 Kč"
   },
   {
     "service": "Výpis z dokumentace, zprávy, potvrzení správné výslovnosti",
-    "price": "300 Kč"
+    "price": "500 Kč"
   }
 ]
